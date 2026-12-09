@@ -27,6 +27,8 @@ Company lo chala mandi employees resign chestunnaru. HR wants to know - Which De
 
 ## 📁 Files in this Repo
 - README.md - Project Details
+## Dashboard Preview
+![SphinxHire HR Dashboard](SPHINXHIRE.png)
 
 ## 👩‍💻 Author
 **Annapurna Velpula**
